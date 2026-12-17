@@ -1,0 +1,18 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.backup_eski_tasarim/
+*.parquet
+*.parquet.part
+/modul_1_veri/tarif_indeksi.json
+/cran.tar.gz
+/.env
+.env.*
+!.env.example
+*.pem
+*.key
+/PROJE_DURUMU.md
+/TEKNIK_RAPOR.md
+/ders kaynakları/

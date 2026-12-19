@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarif Sende</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-mark">T</div>
+      <div>
+        <p class="eyebrow">Mutfaktan sofraya</p>
+        <h1>Tarif Sende</h1>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Elindeki malzemeyi yaz</p>
+      <h2>Bugün ne pişirelim?</h2>
+      <p class="intro">Yemek adı veya malzemeleri arayın, en uygun tarifleri keşfedin.</p>
+    </section>
+    <form id="search-form" class="search-form">
+      <div class="search-input-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="query" name="q" placeholder="Örn. tavuk patates" required>
+      </div>
+      <label class="method-label" for="method">Sıralama yöntemi
+        <select id="method" name="method">
+        <option value="ltc.ntc">SMART ltc.ntc</option>
+        <option value="tfidf">Basit TF-IDF</option>
+        <option value="nnc.atc">SMART nnc.atc</option>
+        </select>
+      </label>
+      <button type="submit">Ara</button>
+    </form>
+    <p id="status" class="status"></p>
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
